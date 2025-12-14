@@ -1,0 +1,50 @@
+{
+    "Basic sBERT": {
+        "precision": 0.5695501649257834,
+        "recall": 0.6,
+        "f1": 0.5639756826010023,
+        "balanced_accuracy": 0.42841861528302205
+    },
+    "PubMed sBERT": {
+        "precision": 0.7415776784943452,
+        "recall": 0.74,
+        "f1": 0.73918627378448,
+        "balanced_accuracy": 0.6333094871230464
+    },
+    "Basic BERT": {
+        "precision": 0.7606904761904761,
+        "recall": 0.75,
+        "f1": 0.7538366726064677,
+        "balanced_accuracy": 0.700132282971266
+    },
+    "Science BERT": {
+        "precision": 0.8425708173690932,
+        "recall": 0.84,
+        "f1": 0.8410044331079692,
+        "balanced_accuracy": 0.7972808970690327
+    },
+    "Bio-Clinical BERT": {
+        "precision": 0.8260529089620513,
+        "recall": 0.825,
+        "f1": 0.8244356814496133,
+        "balanced_accuracy": 0.764827968641528
+    },
+    "Zero-Shot BART": {
+        "precision": 0.3874313531353135,
+        "recall": 0.43,
+        "f1": 0.3820664165103189,
+        "balanced_accuracy": 0.28771186440677965
+    },
+    "Full Ensemble": {
+        "precision": 0.8297416766457311,
+        "recall": 0.83,
+        "f1": 0.827960161537421,
+        "balanced_accuracy": 0.763921036590528
+    },
+    "Select Ensemble": {
+        "precision": 0.8504818559954103,
+        "recall": 0.85,
+        "f1": 0.849095882651666,
+        "balanced_accuracy": 0.7846809969691325
+    }
+}
